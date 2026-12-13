@@ -26,3 +26,7 @@ This is a classroom beta, not a production authentication or medical system. Acc
 ## AI-assisted development
 
 ChatGPT assisted with prototyping, HTML/CSS/JavaScript, serverless endpoints, debugging and code changes. OpenRouter supplies runtime AI inference. The design decisions and feedback-driven iterations were directed by Jimin Kim. Verification included JavaScript syntax checks, ingredient/cuisine ranking tests, simulated local-session checks and API response tests on sample inputs. These are not comprehensive production security or accuracy tests. The deployed source is preserved here for course review.
+
+## Demo Day update
+
+Recipe nutrition is calculated using local USDA FoodData Central reference values and explicit portion assumptions. See [DEMO_DAY_TESTS.md](DEMO_DAY_TESTS.md) for source details, limitations and executed code checks. No live USDA API key is required.

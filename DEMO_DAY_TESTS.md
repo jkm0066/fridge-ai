@@ -22,3 +22,11 @@ Sample results: [{"id":"chickenbowl","kcal":351,"protein":32.5},{"id":"eggrice",
 Recommendation sample: {"goal":"chickenbowl","taste":"gyeranbap"}
 
 These are programmatic code checks, not a completed human usability study or a comprehensive clinical/security validation. The peanut recipe is a synthetic test fixture, not a published recipe.
+
+## Ready-only featured recommendations
+
+- PASS: Complete pantry: both featured picks ready
+- PASS: Ready groups before missing groups
+- PASS: Other cuisine ready: no incomplete preferred dish featured
+- PASS: No complete recipes: empty featured state only
+- PASS: Missing recipes remain visible below

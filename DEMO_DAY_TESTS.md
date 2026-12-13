@@ -30,3 +30,17 @@ These are programmatic code checks, not a completed human usability study or a c
 - PASS: Other cuisine ready: no incomplete preferred dish featured
 - PASS: No complete recipes: empty featured state only
 - PASS: Missing recipes remain visible below
+
+## Minimal-ingredient fallback update
+
+33 curated simple options appear only when the main recipe catalog has no complete match. Water is assumed, other ingredients are not. Some options are snacks/sides. No unsafe or unknown-ingredient recipes are forced; nutrition totals remain unavailable if an ingredient lacks a reference record. These options are deterministic, not runtime AI-generated recipes.
+
+- PASS: Banana only: ready fresh banana, no invented ingredients
+- PASS: Egg and rice without oil/salt: ready simple egg rice
+- PASS: Ready fallback visible with missing ideas below
+- PASS: Chicken only: safe-temperature instructions
+- PASS: Egg allergy: no unsafe fallback
+- PASS: Vegan and soy allergy: rice only, tofu excluded
+- PASS: Existing complete recipes retain priority
+- PASS: Unknown ingredient: no fabricated edible recipe
+- PASS: Fallback has working recipe detail
